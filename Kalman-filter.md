@@ -30,3 +30,19 @@ Initial state 𝑥0 and initial uncertainty 𝑃0
 
 
 
+
+
+
+
+kalman_filter_fly_or_die/
+├── data/                 # Symbolic link to fly_or_die data
+├── src/
+│   ├── __init__.py
+│   ├── config.py         # Configuration parameters
+│   ├── data_loader.py    # Load fly_or_die data
+│   ├── kalman_filter.py  # Kalman filter implementation
+│   ├── sensor_fusion.py  # Multi-sensor fusion
+│   ├── run_pipeline.py   # Main pipeline
+│   └── visualization.py  # Results visualization
+├── requirements.txt
+└── README.md
